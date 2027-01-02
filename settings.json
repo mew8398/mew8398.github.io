@@ -1,0 +1,10 @@
+{
+  "wikipedia": false,
+  "suggestions": true,
+  "community": true,
+  "install": true,
+  "checkLinks": false,
+  "sharedCalendar": false,
+  "pending": false,
+  "artistIndex": true
+}

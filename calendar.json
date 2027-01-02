@@ -1,0 +1,40 @@
+{
+  "snapshot":"2027-01-02",
+  "url":"https://www.meta.ai/share/a/9b1218da-8368-46dc-b860-86a541619d02",
+  "events":[
+    {"id":"uprize-7up","day":"2027-01-02","time":"18:00","until":"19:30","title":"7UP · Du xuân sảng khoái","artists":"UPRIZE","place":"Quảng trường Tam Thắng","address":"Đường Thùy Vân, Vũng Tàu","city":"Vũng Tàu","price":0,"type":"fan"},
+    {"id":"tan-nien","day":"2027-01-02","time":"19:30","until":"21:00","title":"Âm nhạc tân niên","artists":"","place":"SC VivoCity","address":"1058 Nguyễn Văn Linh, Tân Phong, TP.HCM"},
+    {"id":"hip-hop-jam","day":"2027-01-02","time":"21:00","until":"00:30","endDay":"2027-01-03","title":"Hip Hop Jam","artists":"DJ RELXX, JASE","place":"Le Café des Stagiaires","address":"8–10 đường số 54, An Khánh, TP.HCM","price":0},
+    {"id":"son-k-sala","day":"2027-01-03","time":"19:00","until":"20:00","title":"Săn Én Vàng · Giao lưu Sơn.K","artists":"Sơn.K","place":"Thiso Mall Sala","address":"Sảnh lầu 4, Thiso Mall Sala, TP.HCM","price":0,"type":"fan"},
+    {"id":"thom-gigamall","day":"2027-01-08","time":"19:00","until":"20:00","title":"Săn Én Vàng · Giao lưu Thơm","artists":"Thơm (Da LAB)","place":"Gigamall","address":"Lầu 3, Co.opXtra Phạm Văn Đồng, TP.HCM","price":0,"type":"fan"},
+    {"id":"mai-vang-32","day":"2027-01-14","time":"19:30","title":"Lễ trao giải Mai Vàng lần thứ 32","artists":"","place":"Nhà hát Hòa Bình","address":"240–242 Ba Tháng Hai, TP.HCM","type":"award","publisher":"HTV","url":"https://htv.vn/newzgraphic-giai-mai-vang-2026-mo-ban-ve-tham-du-dem-trao-giai-lan-thu-32-tai-nha-hat-hoa-binh-222261230161402289.htm","note":"HTV công bố thời gian dự kiến. Cần vé tham dự. Chưa xác nhận danh sách biểu diễn."},
+    {"id":"lan-song-xanh-29","day":"2027-01-20","time":"18:00","title":"Lễ trao giải Làn Sóng Xanh lần thứ 29","artists":"","place":"Nhà hát Hòa Bình","address":"240–242 Ba Tháng Hai, TP.HCM","type":"award","publisher":"HTV","url":"https://htv.vn/truc-tiep-le-cong-bo-binh-chon-lan-song-xanh-lan-thu-29-nam-2026-222261223134515615.htm","note":"Giờ bắt đầu theo HTV. Đề cử giải thưởng chưa xác nhận nghệ sĩ sẽ biểu diễn."},
+    {"id":"style-expo","day":"2027-01-23","time":"10:00","until":"21:00","title":"Japan Vietnam Style Expo","artists":"Ngô Lan Hương, ERIK","place":"Sân vận động Hoa Lư","address":"2 Đinh Tiên Hoàng, TP.HCM","price":0,"type":"festival","note":"Khung giờ mở cửa của sự kiện. Chưa xác nhận giờ lên sân khấu của từng nghệ sĩ."},
+    {"id":"coca-tet","day":"2027-01-24","time":"15:00","until":"22:00","title":"Coca-Cola Tết Fest","artists":"","place":"Công viên bờ sông Sài Gòn","address":"Công viên bờ sông Sài Gòn, TP.HCM","type":"festival","note":"Bản lịch ghi diễu hành từ 15h và khu vực fanzone từ 18h. Cần kiểm tra điều kiện đổi vé và danh sách biểu diễn năm 2027."},
+    {"id":"jvf-1","day":"2027-02-27","time":"09:00","until":"22:00","title":"Lễ hội Việt – Nhật lần thứ 12 · Ngày 1","artists":"","place":"Công viên Sáng tạo","address":"33/10 Lương Định Của, An Khánh, TP.HCM","type":"festival","price":0,"url":"https://japan-vietnam-festival.jp/ve-chung-toi","publisher":"Japan Vietnam Festival","note":"Giờ mở cửa theo lịch chia sẻ. Chưa có lịch sân khấu riêng."},
+    {"id":"jvf-2","day":"2027-02-28","time":"09:00","until":"22:00","title":"Lễ hội Việt – Nhật lần thứ 12 · Ngày 2","artists":"","place":"Công viên Sáng tạo","address":"33/10 Lương Định Của, An Khánh, TP.HCM","type":"festival","price":0,"url":"https://japan-vietnam-festival.jp/ve-chung-toi","publisher":"Japan Vietnam Festival","note":"Ngày thứ hai theo ghi chú bản lịch. Giờ mở cửa dự kiến, chưa có lịch sân khấu riêng."}
+  ],
+  "pending":[
+    ["2027-01-03","Fanmeeting Duy Khánh","Nhà hát Bến Thành","Duy Khánh, K.O, Mew Amazing","Chờ giờ và thông tin vé"],
+    ["2027-01-03","L’Oréal Paris Celebration Night","Nhà hát Thành phố","IVAN, Captain Boy, Lâm Bảo Ngọc","Chưa xác nhận mở cửa cho công chúng"],
+    ["2027-01-06","COFER Young Fest","Nhà hát Hòa Bình","Kay Trần, Yeolan, Mai Dora, NEW:V","Chờ giờ và điều kiện tham dự"],
+    ["2027-01-06","Special Session with Hung Muzik","TP.HCM","Quang Hùng MasterD","Chờ địa điểm và giờ"],
+    ["2027-01-08","Đêm nhạc K.O","Phòng trà Bến Thành","K.O","Chờ giờ và thông tin vé"],
+    ["2027-01-09","Fanmeeting Hội Làng HaHa","TP.HCM","OSAD","Chờ địa điểm và giờ"],
+    ["2027-01-09","OPPO tại KTX Khu A","Đại học Quốc gia TP.HCM","Ngô Lan Hương","Chờ giờ và điều kiện tham dự"],
+    ["2027-01-09","S FEST · Ngày 1","Công viên bờ sông Sài Gòn","","Chờ giờ và danh sách biểu diễn"],
+    ["2027-01-09","Chung kết The Masked Singer","TP.HCM","buitruonglinh, CONGB","Chờ giờ và địa điểm"],
+    ["2027-01-09","New Mall Vibe All","AEON Mall Tân Phú Celadon","Isaac, Phương Ly, Pháp Kiều, Thanh Duy","Chờ giờ chính thức"],
+    ["2027-01-10","S FEST · Ngày 2","Công viên bờ sông Sài Gòn","Ngô Lan Hương, Lâm Bảo Ngọc","Chờ xác nhận giờ và nghệ sĩ"],
+    ["2027-01-10","Café sinh nhật Sungjin và Young K","Toophee Coffee","", "Fan DAY6 tổ chức, chưa xác nhận giờ"],
+    ["2027-01-10","UPRIZE × Sunlight","GO! An Lạc","UPRIZE","Chờ thông tin vào khu vực khán giả"],
+    ["2027-01-17","OMO Play-On","TP.HCM","CONGB, OSAD, Trang Pháp","Chờ địa điểm và khung giờ"],
+    ["2027-01-18","Đẹp Awards","Renaissance Riverside Saigon","LAMOON, Will","Chờ giờ và điều kiện tham dự"],
+    ["2027-01-20","Đêm nhạc Ngô Lan Hương","Phòng trà Bến Thành","Ngô Lan Hương","Chờ giờ và thông tin vé"],
+    ["2027-01-23","Ngôi Sao Xanh","Nhà hát Hòa Bình","RHYDER","Chờ giờ và điều kiện tham dự"],
+    ["2027-01-23","TikTok Tết Fest · Ngày 1","Công viên Sáng tạo","","Chờ giờ và danh sách biểu diễn"],
+    ["2027-01-23","A Book Date With Jun","AEON Mall Tân Phú Celadon","","Chờ xác nhận lịch ký tặng"],
+    ["2027-01-23","Gala WeChoice","SECC","","Chờ giờ và điều kiện tham dự"],
+    ["2027-01-24","TikTok Tết Fest · Ngày 2","Công viên Sáng tạo","Ngô Lan Hương","Chờ xác nhận giờ và nghệ sĩ"]
+  ]
+}
