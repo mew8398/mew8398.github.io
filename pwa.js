@@ -17,51 +17,13 @@
     site.className = 'pill';
     site.title = 'Sài Gòn Đẹp Lắm (mở trong thẻ mới)';
     if (typeof ico === 'function') site.insertAdjacentHTML('beforeend', ico('external'));
-    const style = document.createElement('style');
-    style.textContent = `
-      #meo-saigon {color:var(--deep);background:var(--soft);border-color:var(--line);gap:7px;
-        font-size:.88rem;padding:9px 14px;min-height:44px;flex:none}
-      #meo-saigon:hover {background:var(--pale);border-color:var(--red)}
-      #meo-saigon svg {width:16px;height:16px}
-      #meo-app-install {gap:9px;align-items:stretch;flex-wrap:wrap}
-      #meo-app-install:has(> :not([hidden])) {margin-bottom:12px}
-      #meo-app-install #meo-install-btn {flex:0 1 auto;margin:0}
-      @media(min-width:801px) {
-        .head:has(#meo-saigon):has(#meo-install-btn:not([hidden])) {gap:9px}
-        .head:has(#meo-saigon):has(#meo-install-btn:not([hidden])) nav {gap:14px}
-        .head:has(#meo-saigon):has(#meo-install-btn:not([hidden])) #fav {padding:9px}
-        .head:has(#meo-saigon):has(#meo-install-btn:not([hidden])) #fav span {display:none}
-        .head:has(#meo-saigon) .brand {font-size:min(1.4rem,1.8vw);gap:7px}
-        .head:has(#meo-saigon) .brand img {width:43px;height:auto}
-      }
-      @media(max-width:670px) {
-        #meo-app-install #meo-saigon, #meo-app-install #meo-install-btn {
-          flex:1 1 auto;padding-inline:10px;font-size:.82rem;gap:5px}
-      }
-      @media(max-width:370px) {
-        #meo-app-install {gap:6px}
-        #meo-app-install #meo-saigon, #meo-app-install #meo-install-btn {font-size:.77rem;padding-inline:8px}
-      }
-    `;
-    document.head.append(style);
+    site.firstChild.textContent = 'Đổi trang';
+    site.setAttribute('aria-label','Đổi trang sang Sài Gòn Đẹp Lắm (mở thẻ mới)');
     bar.prepend(site);
   }
-
-  // Move both shortcuts as a pair, keeping the site accessible in standalone mode.
-  function placeButton() {
-    if (!head) return;
-    const controls = [site, button].filter(el => el && !el.hidden);
-    if (!controls.length) return;
-    const focused = document.activeElement;
-    if (controls.some(el => el.parentNode !== head)) head.append(...controls);
-    if (head.scrollWidth > head.clientWidth + 1 ||
-        controls[controls.length-1].getBoundingClientRect().right > head.getBoundingClientRect().right + 1) {
-      bar.append(...controls);
-    }
-    if (controls.includes(focused) && focused !== document.activeElement) focused.focus({preventScroll:true});
-  }
+  function placeButton() {}
   function refresh() {
-    button.hidden = installed || standalone.matches || navigator.standalone === true;
+    button.hidden = !options.install || installed || standalone.matches || navigator.standalone === true;
     if (button.hidden && dialog.open) dialog.close();
     placeButton();
   }
@@ -142,7 +104,7 @@
   });
   window.addEventListener('hashchange', () => { if (dialog.open) dialog.close(); });
   if ('serviceWorker' in navigator) {
-    navigator.serviceWorker.register('/sw.js').catch(error => {
+    navigator.serviceWorker.register('/sw.js',{updateViaCache:'none'}).catch(error => {
       console.warn('Không thể bật chế độ ngoại tuyến.', error);
     });
   }

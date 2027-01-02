@@ -1,0 +1,711 @@
+[
+  {
+    "id": "hieuthuhai",
+    "name": "HIEUTHUHAI",
+    "fullname": "Trần Minh Hiếu",
+    "birth": "28/09/1999",
+    "job": "Rapper, ca sĩ",
+    "fan": "SUNDAYs",
+    "desc": "SUNDAYs có trang lịch riêng của Hiếu, thông tin đăng ký tham gia sự kiện và các dự án do fan cùng tổ chức. Bạn có thể theo dõi thông báo trực tiếp từ FC bên dưới.",
+    "src": "https://fchieuthuhai.com/",
+    "hits": [
+      "Gây chú ý tại King of Rap 2020, sau đó phát hành album đầu tay “Ai cũng phải bắt đầu từ đâu đó”.",
+      "Giành ngôi quán quân Anh trai “say hi” mùa đầu tiên năm 2024."
+    ],
+    "links": {
+      "Facebook": "https://www.facebook.com/HIEUTHUHAIOFFICIAL",
+      "Instagram": "https://www.instagram.com/hieuthuhai",
+      "YouTube": "https://www.youtube.com/@HIEUTHUHAIOFFICIAL",
+      "TikTok": "https://www.tiktok.com/@hieuthuhai2222"
+    },
+    "fc": {
+      "Facebook": "https://www.facebook.com/fchieuthuhai2222",
+      "Threads": "https://www.threads.com/@fchieuthuhai_ig",
+      "Instagram": "https://www.instagram.com/fchieuthuhai_ig/",
+      "TikTok": "https://www.tiktok.com/@fchieuthuhai2222",
+      "YouTube": "https://www.youtube.com/@FCHIEUTHUHAI_SUNDAY",
+      "Lịch FC": "https://fchieuthuhai.com/lich-trinh"
+    },
+    "wiki": "https://vi.wikipedia.org/wiki/Hieuthuhai",
+    "photo": "https://www.nhaccuatui.com/artist/293180",
+    "gender": "m"
+  },
+  {
+    "id": "phuong-my-chi",
+    "name": "Phương Mỹ Chi",
+    "fullname": "Phương Mỹ Chi",
+    "birth": "13/01/2003",
+    "job": "Ca sĩ",
+    "fan": "Tổ Cò",
+    "desc": "Tổ Cò là tên cộng đồng fan của Phương Mỹ Chi. Tại buổi họp fan “Lò Cò”, Chi cùng khán giả nhìn lại hành trình từ những ngày đầu hát dân ca.",
+    "src": "https://muctim.tuoitre.vn/13-nam-su-nghiep-cua-phuong-my-chi-goi-gon-trong-lo-co-fan-meeting-101260111022443334.htm",
+    "hits": [
+      "Giành ngôi á quân Giọng hát Việt nhí năm 2013.",
+      "Đưa chất liệu văn học và dân gian vào album “Vũ trụ cò bay” năm 2023."
+    ],
+    "links": {
+      "Facebook": "https://www.facebook.com/PhuongMyChi",
+      "Instagram": "https://www.instagram.com/phuongmychi",
+      "YouTube": "https://www.youtube.com/user/c7pmc",
+      "TikTok": "https://www.tiktok.com/@phuongmychiofficial"
+    },
+    "fc": {},
+    "wiki": "https://vi.wikipedia.org/wiki/Phương_Mỹ_Chi",
+    "photo": "https://www.nhaccuatui.com/artist/135270",
+    "gender": "f"
+  },
+  {
+    "id": "quang-hung-masterd",
+    "name": "Quang Hùng MasterD",
+    "fullname": "Lê Quang Hùng",
+    "birth": "07/10/1997",
+    "job": "Ca sĩ, nhạc sĩ",
+    "fan": "Muzik",
+    "desc": "Muzik kết nối fan ở Việt Nam và nhiều nước châu Á. Tại fan meeting D-5, các bạn đã gấp sao giấy để gửi những điều ước tới Quang Hùng.",
+    "src": "https://hoahoctro.tienphong.vn/muzik-xep-sao-gui-uoc-nguyen-toi-fan-meeting-d-5-cua-quang-hung-masterd-post1733723.tpo",
+    "hits": [
+      "Ca khúc “Dễ đến dễ đi” giúp anh có thêm đông đảo khán giả tại Thái Lan.",
+      "Góp mặt trong chương trình Anh trai “say hi” năm 2024 và phát hành “Thủy triều”."
+    ],
+    "links": {
+      "Facebook": "https://www.facebook.com/quanghungmasterd",
+      "Threads": "https://www.threads.com/@quanghung.masterd",
+      "Instagram": "https://www.instagram.com/quanghung.masterd",
+      "YouTube": "https://www.youtube.com/@quanghung.masterd",
+      "TikTok": "https://www.tiktok.com/@qh.masterd"
+    },
+    "fc": {
+      "Muzik": "https://qhmd.mfan.dev/"
+    },
+    "wiki": "https://vi.wikipedia.org/wiki/Quang_Hùng_MasterD",
+    "photo": "https://stars.ticketbox.vn/quang-hung-masterd",
+    "gender": "m"
+  },
+  {
+    "id": "tlinh",
+    "name": "tlinh",
+    "fullname": "Nguyễn Thảo Linh",
+    "birth": "07/10/2000",
+    "job": "Ca sĩ, rapper, nhạc sĩ",
+    "fan": "etherealm",
+    "desc": "Trên trang cộng đồng etherealm, fan có thể gửi câu chuyện đến series “tlinh cảm” và theo dõi các dự án của tlinh.",
+    "src": "https://tlinh.mfan.dev/",
+    "wiki": "https://vietnamnet.vn/tlinh-tag14167431308978832576.html",
+    "photo": "https://www.nhaccuatui.com/artist/312334",
+    "hits": [
+      "Lọt vào chung kết Rap Việt mùa đầu tiên.",
+      "Ra mắt album đầu tay “ái” năm 2023."
+    ],
+    "fc": {
+      "Cộng đồng": "https://tlinh.mfan.dev/"
+    },
+    "links": {
+      "Facebook": "https://www.facebook.com/tlinhww",
+      "Instagram": "https://www.instagram.com/lf.tlinh/",
+      "YouTube": "https://www.youtube.com/channel/UC3O-gNkOsgemkuhuAopEGbA"
+    },
+    "gender": "f"
+  },
+  {
+    "id": "congb",
+    "name": "CONGB",
+    "fullname": "Nguyễn Thành Công",
+    "birth": "08/12/2000",
+    "job": "Ca sĩ, vũ công",
+    "fan": "UNICONG",
+    "desc": "CONGB giới thiệu tên UNICONG khi chuẩn bị ra mắt tại Việt Nam. Hai sắc xanh là màu đại diện nhóm fan.",
+    "src": "https://muctim.tuoitre.vn/tung-la-thuc-tap-sinh-tai-han-quoc-congb-debut-theo-mo-hinh-kpop-101231213135417977.htm",
+    "wiki": "https://suckhoedoisong.vn/nam-vu-cong-kpop-bat-ngo-tro-ve-nuoc-tro-thanh-ca-si-noi-danh-showbiz-viet-169260511153759863.htm",
+    "photo": "https://www.nhaccuatui.com/artist/691334",
+    "hits": [
+      "Đại diện Việt Nam tham gia chương trình Boys Planet ở Hàn Quốc.",
+      "Phát hành EP CONGB812 với ca khúc “mặt trăng và hoa hướng dương”."
+    ],
+    "fc": {},
+    "links": {
+      "Instagram": "https://www.instagram.com/kopsskops/",
+      "YouTube": "https://www.youtube.com/channel/UCwrOfKbDtcD-oa9ScN6XdKQ"
+    },
+    "gender": "m"
+  },
+  {
+    "id": "ha-an-huy",
+    "name": "Hà An Huy",
+    "fullname": "Hà An Huy",
+    "birth": "20/08/2002",
+    "job": "Ca sĩ, nhạc sĩ",
+    "fan": "UngDung",
+    "desc": "Fan ở Hà Nội và TP.HCM từng hẹn nhau chụp ảnh cùng màn hình LED mừng sinh nhật Hà An Huy vào ngày 20/8.",
+    "src": "https://svvn.tienphong.vn/fc-ungdung-doi-mua-check-in-led-chuc-mung-sinh-nhat-chien-tuong-ha-an-huy-post1869812.tpo",
+    "wiki": "https://vnexpress.net/ha-an-huy-ba-lan-chien-thang-cuoc-thi-am-nhac-5131153.html",
+    "photo": "https://www.nhaccuatui.com/artist/499357",
+    "hits": [
+      "Quán quân Bài hát hay nhất phiên bản Big Song Big Deal.",
+      "Giành ngôi quán quân Vietnam Idol 2023."
+    ],
+    "fc": {},
+    "links": {
+      "Facebook": "https://www.facebook.com/haanhuy.official",
+      "Instagram": "https://www.instagram.com/anhuyungdung/",
+      "YouTube": "https://www.youtube.com/channel/UCc4KSaNBMqZQ3GjxZsqDV9g"
+    },
+    "gender": "m"
+  },
+  {
+    "id": "rhyder",
+    "name": "RHYDER",
+    "fullname": "Nguyễn Quang Anh",
+    "birth": "18/03/2001",
+    "job": "Ca sĩ, rapper",
+    "fan": "Flash",
+    "desc": "Flash là tên hội fan của RHYDER. Các nhóm fan tổ chức nhiều dự án mừng sinh nhật anh vào tháng 3.",
+    "src": "https://2024.wechoice.vn/chi-tiet-de-cu-18/flash-fc-rhyder-697.htm",
+    "wiki": "https://thanhnien.vn/rhyder-gioi-thieu-album-dau-tay-185251017220634381.htm",
+    "photo": "https://www.nhaccuatui.com/artist/278780",
+    "hits": [
+      "Quán quân Giọng hát Việt nhí mùa đầu tiên năm 2013.",
+      "Á quân Anh trai “say hi” 2024."
+    ],
+    "fc": {},
+    "links": {
+      "Facebook": "https://bfan.link/RHYDER/facebook",
+      "Instagram": "https://bfan.link/RHYDER/instagram",
+      "YouTube": "https://www.youtube.com/channel/UCPjbFSSZXI7ERLRt3O0CGBQ"
+    },
+    "gender": "m"
+  },
+  {
+    "id": "captain-boy",
+    "name": "Captain Boy",
+    "fullname": "Hoàng Đức Duy",
+    "birth": "11/06/2003",
+    "job": "Rapper, ca sĩ, nhạc sĩ",
+    "fan": "Cừu Có Cánh",
+    "desc": "Cộng đồng Cừu Có Cánh đồng hành cùng Captain Boy tại các sân khấu âm nhạc và hoạt động vì môi trường.",
+    "src": "https://2024.wechoice.vn/chi-tiet-de-cu-18/cuu-co-canh-fc-captain-boy-712.htm",
+    "wiki": "https://voh.com.vn/tieu-su-sao/tieu-su-captain-boy-541959.html",
+    "photo": "https://www.nhaccuatui.com/artist/350551",
+    "hits": [
+      "Được khán giả biết đến qua Rap Việt mùa 3.",
+      "Góp mặt trong đêm chung kết Anh trai “say hi” 2024."
+    ],
+    "fc": {},
+    "links": {
+      "Facebook": "https://www.facebook.com/CaptainH2D",
+      "YouTube": "https://www.youtube.com/channel/UCyHC5u0-njv2elrGp3t5-Vg"
+    },
+    "gender": "m"
+  },
+  {
+    "id": "erik",
+    "name": "ERIK",
+    "fullname": "Lê Trung Thành",
+    "birth": "13/10/1997",
+    "job": "Ca sĩ",
+    "fan": "SeaSea",
+    "desc": "SeaSea là tên fan của ERIK. Các buổi giao lưu cũng là dịp để SeaSea nghe anh kể về những ngày mới đi thi và con đường theo đuổi âm nhạc.",
+    "src": "https://hoahoctro.tienphong.vn/seasea-nhung-vien-pin-hieu-tinh-yeu-mang-den-suc-manh-than-ky-cho-erik-post1216932.tpo",
+    "hits": [
+      "Ra mắt với bản hit “Sau tất cả” năm 2016.",
+      "Cùng MIN thể hiện “Ghen” và phiên bản “Ghen Cô Vy” được biết đến rộng rãi năm 2020."
+    ],
+    "links": {
+      "Facebook": "https://www.facebook.com/erikerik.official",
+      "Instagram": "https://www.instagram.com/erikthanh_",
+      "YouTube": "https://www.youtube.com/channel/UCQnw0PycCRlSsT8fQlTDyBA",
+      "TikTok": "https://www.tiktok.com/@erikkkofficial"
+    },
+    "fc": {},
+    "wiki": "https://vi.wikipedia.org/wiki/Erik_(ca_sĩ)",
+    "photo": "https://www.nhaccuatui.com/artist/120092",
+    "gender": "m"
+  },
+  {
+    "id": "quan-ap",
+    "name": "Quân A.P",
+    "fullname": "Phạm Anh Quân",
+    "birth": "24/01/1997",
+    "job": "Ca sĩ",
+    "fan": "FC Quân A.P",
+    "desc": "Fan thường chia sẻ lịch gặp gỡ, thông tin bình chọn và hoạt động cổ vũ Quân A.P. Hãy kiểm tra thông báo trên trang nghệ sĩ trước khi đăng ký tham gia.",
+    "src": "https://hoahoctro.tienphong.vn/toan-canh-tranh-cai-ban-dieu-hanh-fanclub-quan-a-p-fan-xot-xa-khi-ca-si-xin-loi-post1678574.tpo",
+    "hits": [
+      "Ra mắt MV “Ai là người thương em” năm 2019.",
+      "Giành giải Nghệ sĩ châu Á xuất sắc tại Việt Nam ở MAMA 2021."
+    ],
+    "links": {
+      "Facebook": "https://www.facebook.com/QuanAP.Fanpage",
+      "Instagram": "https://www.instagram.com/quan.phamanh",
+      "YouTube": "https://www.youtube.com/@QuanA.POfficial",
+      "TikTok": "https://www.tiktok.com/@quanap_official"
+    },
+    "fc": {},
+    "wiki": "https://vi.wikipedia.org/wiki/Quân_A.P",
+    "photo": "https://www.nhaccuatui.com/artist/288416",
+    "gender": "m"
+  },
+  {
+    "id": "son-tung-mtp",
+    "name": "Sơn Tùng M-TP",
+    "fullname": "Nguyễn Thanh Tùng",
+    "birth": "05/07/1994",
+    "job": "Ca sĩ, nhạc sĩ",
+    "fan": "Sky",
+    "desc": "Sơn Tùng gọi người hâm mộ là Sky. Những buổi họp fan vào dịp sinh nhật tháng 7 là cơ hội để Sky cùng hát những ca khúc gắn với anh.",
+    "src": "https://vtv.vn/van-hoa-giai-tri/to-chuc-hop-fan-o-ha-noi-son-tung-m-tp-khien-cac-sky-phat-sot-20170609090140689.htm",
+    "hits": [
+      "Đưa âm nhạc Việt đến khán giả quốc tế với “Hãy trao cho anh”, kết hợp cùng Snoop Dogg.",
+      "Tổ chức chuỗi đêm nhạc Sky Tour năm 2019 và phát hành phim tư liệu cùng tên năm 2020."
+    ],
+    "links": {
+      "Facebook": "https://www.facebook.com/MTP.Fan",
+      "Threads": "https://www.threads.com/@sontungmtp",
+      "Instagram": "https://www.instagram.com/sontungmtp",
+      "YouTube": "https://www.youtube.com/channel/UClyA28-01x4z60eWQ2kiNbA",
+      "TikTok": "https://www.tiktok.com/@capyboiii_7"
+    },
+    "fc": {},
+    "wiki": "https://vi.wikipedia.org/wiki/Sơn_Tùng_M-TP",
+    "photo": "https://www.nhaccuatui.com/artist/63207",
+    "gender": "m"
+  },
+  {
+    "id": "hoa-minzy",
+    "name": "Hòa Minzy",
+    "fullname": "Nguyễn Thị Hòa",
+    "birth": "31/05/1995",
+    "job": "Ca sĩ",
+    "fan": "Nhà Liều",
+    "desc": "Tên đầy đủ là Đại Gia Đình Nhà Liều. Trên chiếc gậy cổ vũ màu hồng của fan có những chữ cái viết tắt của tên đại gia đình.",
+    "src": "https://kenh14.vn/chang-thua-kem-gi-cac-idol-han-quoc-ca-si-viet-cung-so-huu-nhung-lightstick-doc-dao-khien-fc-phong-mui-tu-hao-20190819221441135.chn",
+    "hits": [
+      "Quán quân Học viện ngôi sao mùa đầu tiên năm 2014.",
+      "Kể câu chuyện về quê hương và văn hóa Kinh Bắc qua MV “Bắc Bling” năm 2025."
+    ],
+    "links": {
+      "Facebook": "https://www.facebook.com/HVNS.Hoaminzy",
+      "Instagram": "https://www.instagram.com/hoaminzy_rose",
+      "YouTube": "https://www.youtube.com/channel/UCjm_FW7t1gam7qLldSVOclw"
+    },
+    "fc": {},
+    "wiki": "https://vi.wikipedia.org/wiki/Hòa_Minzy",
+    "photo": "https://www.nhaccuatui.com/artist/130665",
+    "gender": "f"
+  },
+  {
+    "id": "duc-phuc",
+    "name": "Đức Phúc",
+    "fullname": "Nguyễn Đức Phúc",
+    "birth": "15/10/1996",
+    "job": "Ca sĩ",
+    "fan": "SunSun",
+    "desc": "SunSun là tên thân mật của cộng đồng yêu giọng hát Đức Phúc. Tên gọi gợi hình ảnh những tia nắng, cũng là chủ đề được fan dùng khi gặp gỡ anh.",
+    "src": "https://hoahoctro.tienphong.vn/cung-sunsun-hoa-thanh-tia-nang-nhe-nhang-mo-cua-trai-tim-duc-phuc-post1213981.tpo",
+    "hits": [
+      "Quán quân Giọng hát Việt 2015, thành viên đội Mỹ Tâm.",
+      "Hợp tác cùng nhóm 911 trong “Em đồng ý (I Do)” năm 2023."
+    ],
+    "links": {
+      "Facebook": "https://www.facebook.com/ducphuc.info",
+      "YouTube": "https://www.youtube.com/channel/UCVIIa6OL-FautUqhHjAoz_A",
+      "TikTok": "https://www.tiktok.com/@ducphucofficial"
+    },
+    "fc": {},
+    "wiki": "https://vi.wikipedia.org/wiki/Đức_Phúc",
+    "photo": "https://www.nhaccuatui.com/artist/77807",
+    "gender": "m"
+  },
+  {
+    "id": "soobin",
+    "name": "SOOBIN",
+    "fullname": "Nguyễn Huỳnh Sơn",
+    "birth": "10/09/1992",
+    "job": "Ca sĩ, nhạc sĩ",
+    "fan": "KINGDOM",
+    "desc": "KINGDOM là “vương quốc” của những người yêu nhạc SOOBIN. Cộng đồng giành giải Best Fandom Forever tại WeChoice Awards 2024.",
+    "src": "https://kenh14.vn/kingdom-fandom-cua-soobin-xuat-sac-gianh-chien-thang-o-bff-best-fandom-forever-hang-muc-moi-toanh-cua-wechoice-awards-2024-215250112232800748.chn",
+    "hits": [
+      "Được đông đảo khán giả biết đến với bản ballad “Phía sau một cô gái”.",
+      "Phát hành album “Bật nó lên” và tham gia Anh trai vượt ngàn chông gai năm 2024."
+    ],
+    "links": {
+      "Facebook": "https://www.facebook.com/soobin.109",
+      "Threads": "https://www.threads.com/@soobin.hoangson",
+      "Instagram": "https://www.instagram.com/soobin.hoangson",
+      "YouTube": "https://www.youtube.com/@soobinofficial",
+      "TikTok": "https://www.tiktok.com/@soobin.hoangson_official"
+    },
+    "fc": {},
+    "wiki": "https://vi.wikipedia.org/wiki/Soobin_Hoàng_Sơn",
+    "photo": "https://www.nhaccuatui.com/artist/100557",
+    "gender": "m"
+  },
+  {
+    "id": "my-tam",
+    "name": "Mỹ Tâm",
+    "fullname": "Phan Thị Mỹ Tâm",
+    "birth": "16/01/1981",
+    "job": "Ca sĩ, nhạc sĩ",
+    "fan": "Mỹ Tâm Tộc",
+    "desc": "Người hâm mộ của “Họa mi tóc nâu” lưu giữ hình ảnh sân khấu, video và những kỷ niệm gặp gỡ Mỹ Tâm trên trang của FC.",
+    "src": "https://fanclubmytam.wordpress.com/",
+    "hits": [
+      "Album “Tâm 9” lọt vào bảng xếp hạng World Albums của Billboard.",
+      "Thực hiện hai đêm nhạc “Tri âm” tại TP.HCM và Hà Nội."
+    ],
+    "links": {
+      "Facebook": "https://www.facebook.com/mytamsinger1981",
+      "YouTube": "https://www.youtube.com/@MyTam",
+      "TikTok": "https://www.tiktok.com/@mytamchuaconoidunggi"
+    },
+    "fc": {
+      "Facebook": "https://www.facebook.com/fanclubmytam"
+    },
+    "wiki": "https://vi.wikipedia.org/wiki/Mỹ_Tâm",
+    "photo": "https://www.nhaccuatui.com/artist/6736",
+    "gender": "f"
+  },
+  {
+    "id": "den-vau",
+    "name": "Đen Vâu",
+    "fullname": "Nguyễn Đức Cường",
+    "birth": "13/05/1989",
+    "job": "Rapper, nhạc sĩ",
+    "fan": "Đồng Âm",
+    "desc": "Đen dùng tên Đồng Âm để nói về sự đồng điệu giữa người viết nhạc và người nghe. Đây cũng là cách fan gọi nhau khi tìm bạn cùng đi xem Show của Đen.",
+    "src": "https://dantri.com.vn/nhip-song-tre/den-vau-giai-thich-ten-fanclub-nguoi-ham-mo-dong-loat-khen-chi-ly-20210825111437193.htm",
+    "hits": [
+      "Cùng Linh Cáo ghi dấu ấn với “Đưa nhau đi trốn”.",
+      "Dành doanh thu từ MV “Nấu ăn cho em” để hỗ trợ trẻ em vùng cao."
+    ],
+    "links": {
+      "Facebook": "https://www.facebook.com/denvau",
+      "Instagram": "https://www.instagram.com/den.vau",
+      "YouTube": "https://www.youtube.com/channel/UCWu91J5KWEj1bQhCBuGeJxw"
+    },
+    "fc": {},
+    "wiki": "https://vi.wikipedia.org/wiki/Đen_(rapper)",
+    "photo": "https://www.nhaccuatui.com/artist/49721",
+    "gender": "m"
+  },
+  {
+    "id": "toc-tien",
+    "name": "Tóc Tiên",
+    "fullname": "Nguyễn Khoa Tóc Tiên",
+    "birth": "13/05/1989",
+    "job": "Ca sĩ",
+    "fan": "TIXIES",
+    "desc": "TIXIES đã cùng Tóc Tiên biến rạp xiếc thành sân khấu cho fancon đầu tiên của cô. Khán giả được xem cả tiết mục đu dây và màn hát dưới mưa.",
+    "src": "https://hoahoctro.tienphong.vn/toc-tien-to-chuc-fancon-o-rap-xiec-fan-vo-oa-boi-khoanh-khac-du-day-va-hat-duoi-mua-post1748530.tpo",
+    "hits": [
+      "Tạo trào lưu vũ điệu cồng chiêng với ca khúc “Ngày mai” tại The Remix 2015.",
+      "Trở thành huấn luyện viên Giọng hát Việt năm 2017."
+    ],
+    "links": {
+      "Facebook": "https://www.facebook.com/toctien1305",
+      "Instagram": "https://www.instagram.com/toctien1305",
+      "YouTube": "https://www.youtube.com/@toctien1305",
+      "TikTok": "https://www.tiktok.com/@toctien_official"
+    },
+    "fc": {},
+    "wiki": "https://vi.wikipedia.org/wiki/Tóc_Tiên_(ca_sĩ)",
+    "photo": "https://www.nhaccuatui.com/artist/7592",
+    "gender": "f"
+  },
+  {
+    "id": "quoc-thien",
+    "name": "Quốc Thiên",
+    "fullname": "Trần Quốc Thiên",
+    "birth": "09/04/1988",
+    "job": "Ca sĩ",
+    "fan": "FC Quốc Thiên",
+    "desc": "Ngoài các đêm nhạc riêng, fan từng gặp Quốc Thiên tại buổi giao lưu của nhóm Nhà Trẻ ở Hà Nội cùng Binz, Tiến Luật và Duy Khánh.",
+    "src": "https://thanhnien.vn/quoc-thien-toi-voi-binz-cung-tuoi-nhung-trai-nguoc-nhau-185241213142117353.htm",
+    "hits": [
+      "Đăng quang Vietnam Idol mùa thứ hai, năm 2008.",
+      "Tham gia Anh trai vượt ngàn chông gai và thực hiện live show “SKYNote” năm 2024."
+    ],
+    "links": {
+      "Facebook": "https://www.facebook.com/quocthiensinger",
+      "Instagram": "https://www.instagram.com/quocthien_",
+      "YouTube": "https://www.youtube.com/channel/UCTtZe0UfxgkY54YptywceTw",
+      "TikTok": "https://www.tiktok.com/@quocthiensinger"
+    },
+    "fc": {},
+    "wiki": "https://vi.wikipedia.org/wiki/Quốc_Thiên",
+    "photo": "https://www.nhaccuatui.com/artist/36860",
+    "gender": "m"
+  },
+  {
+    "id": "lam-truong",
+    "name": "Lam Trường",
+    "fullname": "Tiêu Lam Trường",
+    "birth": "14/10/1974",
+    "job": "Ca sĩ",
+    "fan": "FC Lam Trường",
+    "desc": "Người hâm mộ gọi Lam Trường là “Anh Hai” hay “A2”. FC của anh là một trong những cộng đồng fan Việt đã tham gia các hoạt động thiện nguyện từ những năm 2000.",
+    "src": "https://thanhnien.vn/cung-fan-club-di-lam-tu-thien-185127085.htm",
+    "hits": [
+      "Ghi dấu ấn ở thời kỳ đầu của bảng xếp hạng Làn Sóng Xanh với “Tình thôi xót xa”.",
+      "Đảm nhận vai trò huấn luyện viên Giọng hát Việt 2018."
+    ],
+    "links": {
+      "Facebook": "https://www.facebook.com/tieulamtruong"
+    },
+    "fc": {},
+    "wiki": "https://vi.wikipedia.org/wiki/Lam_Trường",
+    "photo": "https://www.nhaccuatui.com/artist/48700",
+    "gender": "m"
+  },
+  {
+    "id": "bao-anh",
+    "name": "Bảo Anh",
+    "fullname": "Nguyễn Hoài Bảo Anh",
+    "birth": "03/09/1992",
+    "job": "Ca sĩ, diễn viên",
+    "fan": "FC Bảo Anh",
+    "desc": "Fan từng dành tặng Bảo Anh một buổi mừng sinh nhật bất ngờ. Cô đã chia sẻ video cuộc gặp này trên kênh YouTube của mình.",
+    "src": "https://www.youtube.com/watch?v=jplGztjq_FA",
+    "hits": [
+      "Bước ra từ mùa đầu tiên của Giọng hát Việt năm 2012.",
+      "Ghi dấu ấn với loạt ballad “Anh muốn em sống sao” và “Sống xa anh chẳng dễ dàng”."
+    ],
+    "links": {
+      "Facebook": "https://www.facebook.com/NguyenHoaiBaoAnhFanPage",
+      "Threads": "https://www.threads.com/@baoanh0309",
+      "Instagram": "https://www.instagram.com/baoanh0309",
+      "TikTok": "https://www.tiktok.com/@baoanh.official"
+    },
+    "fc": {},
+    "wiki": "https://vi.wikipedia.org/wiki/Bảo_Anh_(ca_sĩ)",
+    "photo": "https://www.nhaccuatui.com/artist/12516",
+    "gender": "f"
+  },
+  {
+    "id": "amee",
+    "name": "AMEE",
+    "fullname": "Trần Huyền My",
+    "birth": "23/03/2000",
+    "job": "Ca sĩ",
+    "fan": "Fan AMEE",
+    "fcMissing": true,
+    "desc": "Mèo chưa xác nhận tên hội fan của AMEE. Bạn có thể tìm bài đăng của cộng đồng hoặc xem thông báo từ nghệ sĩ.",
+    "src": "https://www.youtube.com/channel/UCCF91sLycgCnTMUN6nNwEGQ",
+    "hits": [
+      "Ra mắt với “Anh nhà ở đâu thế”, tiếp nối bằng “Đen đá không đường”.",
+      "Phát hành album đầu tay dreAMEE."
+    ],
+    "links": {
+      "YouTube": "https://www.youtube.com/channel/UCCF91sLycgCnTMUN6nNwEGQ"
+    },
+    "fc": {},
+    "wiki": "https://tuoitre.vn/amee.html",
+    "photo": "https://www.nhaccuatui.com/artist/283358",
+    "gender": "f"
+  },
+  {
+    "id": "vstra",
+    "name": "VSTRA",
+    "fullname": "Phạm Nguyễn Hạnh Ngân",
+    "birth": "03/07/2002",
+    "job": "Ca sĩ",
+    "fan": "Fan VSTRA",
+    "fcMissing": true,
+    "desc": "Mèo chưa xác nhận tên hội fan của VSTRA. Bạn có thể tìm bài đăng của cộng đồng hoặc xem thông báo từ nghệ sĩ.",
+    "src": "https://www.youtube.com/channel/UCWRYRaB_OjlrMCsmwp3maLg",
+    "hits": [
+      "Được biết đến qua “Internet Love” và “Ai ngoài anh”.",
+      "Phát hành album mang tên VSTRA và dự án Triệu (Phase 1 of 3)."
+    ],
+    "links": {
+      "YouTube": "https://www.youtube.com/channel/UCWRYRaB_OjlrMCsmwp3maLg"
+    },
+    "fc": {},
+    "wiki": "https://kenh14.vn/vstra-toi-nghi-tro-thanh-mot-ngoi-sao-quoc-te-la-muc-tieu-rat-dang-de-dat-ra-215261205020014162.chn",
+    "photo": "https://www.nhaccuatui.com/artist/431980",
+    "gender": "f"
+  },
+  {
+    "id": "min",
+    "name": "MIN",
+    "fullname": "Nguyễn Minh Hằng",
+    "birth": "07/12/1988",
+    "job": "Ca sĩ",
+    "fan": "Fan MIN",
+    "fcMissing": true,
+    "desc": "Mèo chưa xác nhận tên hội fan của MIN. Bạn có thể tìm bài đăng của cộng đồng hoặc xem thông báo từ nghệ sĩ.",
+    "src": "https://www.youtube.com/channel/UCLFOZcEUPlwdc02FHkOpqkA",
+    "hits": [
+      "Từng hoạt động trong nhóm nhảy St.319 trước khi theo đuổi ca hát.",
+      "Ghi dấu ấn với “Có em chờ” và bản song ca “Ghen” cùng ERIK."
+    ],
+    "links": {
+      "YouTube": "https://www.youtube.com/channel/UCLFOZcEUPlwdc02FHkOpqkA"
+    },
+    "fc": {},
+    "wiki": "https://vietnamnet.vn/min-tag15784402425448598708.html",
+    "photo": "https://www.nhaccuatui.com/artist/146743",
+    "gender": "f"
+  },
+  {
+    "id": "orange",
+    "name": "Orange",
+    "fullname": "Khương Hoàn Mỹ",
+    "birth": "15/02/1997",
+    "job": "Ca sĩ",
+    "fan": "Fan Orange",
+    "fcMissing": true,
+    "desc": "Mèo chưa xác nhận tên hội fan của Orange. Bạn có thể tìm bài đăng của cộng đồng hoặc xem thông báo từ nghệ sĩ.",
+    "src": "https://www.youtube.com/channel/UCpg3O1quTzj7QpDHdhu6pNw",
+    "hits": [
+      "Góp giọng trong bản hit “Người lạ ơi”.",
+      "Lọt vào Top 5 Em xinh “say hi” năm 2025."
+    ],
+    "links": {
+      "YouTube": "https://www.youtube.com/channel/UCpg3O1quTzj7QpDHdhu6pNw",
+      "Instagram": "https://www.instagram.com/orange.97_/"
+    },
+    "fc": {},
+    "wiki": "https://vietnamnet.vn/orange-tag6730220877674761842.html",
+    "photo": "https://www.nhaccuatui.com/artist/66948",
+    "gender": "f"
+  },
+  {
+    "id": "huong-tram",
+    "name": "Hương Tràm",
+    "fullname": "Phạm Thị Hương Tràm",
+    "birth": "15/05/1995",
+    "job": "Ca sĩ",
+    "fan": "Fan Hương Tràm",
+    "fcMissing": true,
+    "desc": "Mèo chưa xác nhận tên hội fan của Hương Tràm. Bạn có thể tìm bài đăng của cộng đồng hoặc xem thông báo từ nghệ sĩ.",
+    "src": "https://www.youtube.com/channel/UC4xAg5aKueJ7dl2Q5WLP_1g",
+    "hits": [
+      "Quán quân Giọng hát Việt mùa đầu tiên năm 2012.",
+      "Ghi dấu với các bản ballad “Em gái mưa” và “Duyên mình lỡ”."
+    ],
+    "links": {
+      "YouTube": "https://www.youtube.com/channel/UC4xAg5aKueJ7dl2Q5WLP_1g",
+      "Facebook": "https://www.facebook.com/huongtram.official"
+    },
+    "fc": {},
+    "wiki": "https://tuoitre.vn/huong-tram.html",
+    "photo": "https://www.nhaccuatui.com/artist/91976",
+    "gender": "f"
+  },
+  {
+    "id": "bich-phuong",
+    "name": "Bích Phương",
+    "fullname": "Bùi Thị Bích Phương",
+    "birth": "30/09/1989",
+    "job": "Ca sĩ",
+    "fan": "Fan Bích Phương",
+    "fcMissing": true,
+    "desc": "Mèo chưa xác nhận tên hội fan của Bích Phương. Bạn có thể tìm bài đăng của cộng đồng hoặc xem thông báo từ nghệ sĩ.",
+    "src": "https://www.youtube.com/channel/UC90LfbAFYhRLh86Qd-Fs4zg",
+    "hits": [
+      "Bước ra từ cuộc thi Vietnam Idol 2010.",
+      "Chuyển từ ballad sang pop với “Bùa yêu”, “Đi đu đưa đi”."
+    ],
+    "links": {
+      "YouTube": "https://www.youtube.com/channel/UC90LfbAFYhRLh86Qd-Fs4zg",
+      "Facebook": "https://www.facebook.com/bichphuongofficial"
+    },
+    "fc": {},
+    "wiki": "https://tuoitre.vn/bich-phuong.html",
+    "photo": "https://www.nhaccuatui.com/artist/82091",
+    "gender": "f"
+  },
+  {
+    "id": "phuong-ly",
+    "name": "Phương Ly",
+    "fullname": "Trần Phương Ly",
+    "birth": "28/10/1990",
+    "job": "Ca sĩ",
+    "fan": "Fan Phương Ly",
+    "fcMissing": true,
+    "desc": "Mèo chưa xác nhận tên hội fan của Phương Ly. Bạn có thể tìm bài đăng của cộng đồng hoặc xem thông báo từ nghệ sĩ.",
+    "src": "https://www.youtube.com/channel/UCVfTp0vAXnuDL8SSI8tPYGA",
+    "hits": [
+      "Kết hợp cùng JustaTee trong “Mặt trời của em”.",
+      "Tiếp tục được khán giả đón nhận qua “Anh là ai”."
+    ],
+    "links": {
+      "YouTube": "https://www.youtube.com/channel/UCVfTp0vAXnuDL8SSI8tPYGA",
+      "Facebook": "https://www.facebook.com/tr.phuongly",
+      "Instagram": "https://www.instagram.com/may__lily/"
+    },
+    "fc": {},
+    "wiki": "https://tuoitre.vn/phuong-ly.html",
+    "photo": "https://www.nhaccuatui.com/artist/13995",
+    "gender": "f"
+  },
+  {
+    "id": "juky-san",
+    "name": "Juky San",
+    "fullname": "Trần Thị Dung",
+    "birth": "14/01/1998",
+    "job": "Ca sĩ",
+    "fan": "Fan Juky San",
+    "fcMissing": true,
+    "desc": "Mèo chưa xác nhận tên hội fan của Juky San. Bạn có thể tìm bài đăng của cộng đồng hoặc xem thông báo từ nghệ sĩ.",
+    "src": "https://www.youtube.com/channel/UC78x4PoknbPpD4KkeoVaKZQ",
+    "hits": [
+      "Tham gia Giọng hát Việt năm 2019.",
+      "Được chú ý qua “Phải chăng em đã yêu” kết hợp cùng RedT."
+    ],
+    "links": {
+      "YouTube": "https://www.youtube.com/channel/UC78x4PoknbPpD4KkeoVaKZQ",
+      "Facebook": "https://www.facebook.com/jukysan141"
+    },
+    "fc": {},
+    "wiki": "https://vietnamnet.vn/juky-san-tag10971158601297596464.html",
+    "photo": "https://www.nhaccuatui.com/artist/284037",
+    "gender": "f"
+  },
+  {
+    "id": "chi-pu",
+    "name": "Chi Pu",
+    "fullname": "Nguyễn Thùy Chi",
+    "birth": "14/06/1993",
+    "job": "Ca sĩ, diễn viên",
+    "fan": "SUNSHINE",
+    "fcMissing": false,
+    "desc": "Chi Pu công bố tên gọi SUNSHINE trong buổi gặp gỡ người hâm mộ.",
+    "src": "https://vov.vn/van-hoa/nghe-si/chi-pu-to-chuc-gap-go-fan-ra-mat-ten-fandom-moi-sunshine-692241.vov",
+    "hits": [
+      "Phát hành “Đóa hoa hồng” và “Anh ơi ở lại”.",
+      "Tham gia chương trình Đạp gió 2023 tại Trung Quốc."
+    ],
+    "links": {
+      "YouTube": "https://www.youtube.com/channel/UCuxh56VsQXSrRzbeKwDIyqQ"
+    },
+    "fc": {},
+    "wiki": "https://vietnamnet.vn/chi-pu-tag3418114565373495687.html",
+    "photo": "https://www.nhaccuatui.com/artist/132384",
+    "gender": "f"
+  },
+  {
+    "id": "hoang-thuy-linh",
+    "name": "Hoàng Thùy Linh",
+    "fullname": "Hoàng Thùy Linh",
+    "birth": "11/08/1988",
+    "job": "Ca sĩ, diễn viên",
+    "fan": "Fan Hoàng Thùy Linh",
+    "fcMissing": true,
+    "desc": "Mèo chưa xác nhận tên hội fan của Hoàng Thùy Linh. Bạn có thể tìm bài đăng của cộng đồng hoặc xem thông báo từ nghệ sĩ.",
+    "src": "https://www.youtube.com/channel/UCMLVQcgkkFsTR7o8_sMt7lQ",
+    "hits": [
+      "Kết hợp chất liệu dân gian và nhạc điện tử trong “Để Mị nói cho mà nghe”.",
+      "“See Tình” lan tỏa qua các điệu nhảy trên mạng xã hội."
+    ],
+    "links": {
+      "YouTube": "https://www.youtube.com/channel/UCMLVQcgkkFsTR7o8_sMt7lQ",
+      "Facebook": "https://www.facebook.com/hoangthuylinh.singer"
+    },
+    "fc": {},
+    "wiki": "https://tuoitre.vn/hoang-thuy-linh.html",
+    "photo": "https://www.nhaccuatui.com/artist/12574",
+    "gender": "f"
+  }
+]
