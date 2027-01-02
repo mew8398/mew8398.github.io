@@ -1369,6 +1369,35 @@ header nav{gap:clamp(16px,2vw,31px)}
 
 
 
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" sizes="192x192" href="/pwa-icon-192.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Mèo Siêu Quậy">
+<script defer src="/pwa.js"></script>
+<style>
+#meo-install-btn,#meo-confirm{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:999px;background:var(--red);color:white;font-weight:700;font-size:.88rem;padding:10px 16px;min-height:44px;width:max-content;white-space:nowrap;flex:none}
+#meo-install-btn:hover,#meo-confirm:hover{background:var(--deep)}
+#meo-install-btn[hidden],#meo-confirm[hidden]{display:none!important}
+#meo-install-btn:disabled{opacity:.7}
+#meo-install-btn svg{width:18px;height:18px;stroke-width:2.2}
+[data-mode=dark] :is(#meo-install-btn,#meo-confirm){color:#281314}
+#meo-app-install{display:flex;justify-content:flex-end}
+#meo-app-install #meo-install-btn{flex:1;margin-bottom:12px}
+#meo-install-help{width:min(420px,92%);margin:auto;padding:26px;overflow:auto;border-radius:23px;line-height:1.55}
+#meo-install-help h2{font-size:1.65rem;margin:12px 0 18px}
+#meo-install-help img{display:block;width:62px;height:62px;border-radius:50%}
+#meo-install-help ol{padding:0;margin:0;list-style:none;counter-reset:guide}
+#meo-install-help li{display:flex;gap:11px;align-items:baseline;font-size:.93rem}
+#meo-install-help li+li{margin-top:12px}
+#meo-install-help li:before{counter-increment:guide;content:counter(guide);text-align:center;line-height:26px;flex:none;width:26px;border-radius:50%;font-size:.82rem;font-weight:700;color:var(--deep);background:var(--pale)}
+#meo-install-help .close{right:16px;top:16px}
+#meo-confirm{margin-top:18px;width:100%}
+@media(min-width:1111px){.head:has(#meo-install-btn:not([hidden])) nav{gap:clamp(14px,1.4vw,21px)}}
+@media(min-width:1111px) and (max-width:1260px){.head:has(#meo-install-btn:not([hidden])) .favorite span{display:none}.head:has(#meo-install-btn:not([hidden])) .favorite{padding:9px}}
+@media(max-width:670px){#meo-install-help{padding:22px}}
+@media(display-mode:standalone){#meo-install-btn{display:none!important}}
+</style>
 </head>
 <body>
 <a href="#main" class="skip">Đến nội dung chính</a>
@@ -1378,6 +1407,14 @@ header nav{gap:clamp(16px,2vw,31px)}
 <button id="theme" class="circle" aria-label="Chế độ tối"></button><a class="favorite pill" href="#yeu-thich" id="fav"></a>
 </div></header>
 <main id="main" class="wrap">
+<div id="meo-app-install"><button type="button" id="meo-install-btn" aria-haspopup="dialog" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></svg>Tải ứng dụng</button></div>
+<dialog id="meo-install-help" aria-labelledby="meo-install-title">
+<button class="circle close" type="button" id="meo-close" aria-label="Đóng hướng dẫn" autofocus><i data-symbol="close"></i></button>
+<img src="/pwa-icon-192.png" alt="" width="62" height="62">
+<h2 id="meo-install-title">Cài Mèo Siêu Quậy</h2>
+<ol id="meo-install-steps"></ol>
+<button id="meo-confirm" type="button" hidden>Cài đặt ngay</button>
+</dialog>
 <div id="community"></div><div id="topline"></div><section class="hero" id="hero">
 <div class="intro">
 <h1>Nghệ sĩ <span>&amp; Fan Việt</span></h1>
