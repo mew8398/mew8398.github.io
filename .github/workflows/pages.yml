@@ -1,0 +1,92 @@
+name: Mèo Siêu Quậy Pages
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+  schedule:
+    - cron: '17 22 * * *'
+permissions:
+  contents: read
+concurrency:
+  group: meo-pages
+  cancel-in-progress: false
+jobs:
+  build:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    permissions:
+      contents: write
+    outputs:
+      publish: ${{ steps.ready.outputs.publish }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+      - name: Kiểm tra điều kiện vận hành
+        id: ready
+        run: |
+          if test -f check.mjs; then
+            echo 'publish=yes' >> "$GITHUB_OUTPUT"
+          else
+            curl -fsSL --max-time 25 -A 'MeoSieuQuay/1.0 (https://github.com/mew8398/mew8398.github.io)' https://wikimedia.org/robots.txt | head -c 5000
+          fi
+      - uses: actions/setup-node@v6
+        if: steps.ready.outputs.publish == 'yes'
+        with:
+          node-version: 24
+      - name: Dựng và kiểm tra trước khi đăng
+        if: steps.ready.outputs.publish == 'yes'
+        run: |
+          npm install --no-save --no-package-lock --ignore-scripts --no-audit --no-fund playwright-core@1.55.1 robots-parser@3.0.1
+          node check.mjs --update --browser
+      - name: Lưu dữ liệu đã kiểm tra
+        if: steps.ready.outputs.publish == 'yes'
+        run: |
+          git add -- data assets index.html base.css base.js pwa.js sw.js TINH-TRANG.md
+          if ! git diff --cached --quiet; then
+            bot='github-actions[bot]'
+            git config user.name "$bot"
+            git config user.email "41898282+$bot@users.noreply.github.com"
+            git commit -m 'Cập nhật dữ liệu và tình trạng nguồn'
+          fi
+          git push origin HEAD:main
+      - uses: actions/upload-pages-artifact@v4
+        if: steps.ready.outputs.publish == 'yes'
+        with:
+          path: dist
+  deploy:
+    needs: build
+    if: needs.build.outputs.publish == 'yes'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.release.outputs.page_url }}
+    steps:
+      - uses: actions/deploy-pages@v4
+        id: release
+  verify:
+    needs: deploy
+    if: github.event_name != 'schedule'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+      - run: npm install --no-save --no-package-lock --ignore-scripts --no-audit --no-fund playwright-core@1.55.1
+      - run: node smoke.mjs https://mew8398.github.io/
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: kiem-tra-trang-that
+          path: snapshots/
+          retention-days: 3
