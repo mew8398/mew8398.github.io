@@ -1,4 +1,4 @@
-const CACHE = "meo-sieu-quay-shell-v1";
+const CACHE = "meo-sieu-quay-shell-v2";
 const ENTRY = "/";
 self.addEventListener("install", event => {
   event.waitUntil(caches.open(CACHE).then(cache => cache.addAll([ENTRY, "/pwa.js", "/manifest.webmanifest", "/pwa-icon-192.png", "/pwa-icon-512.png"])));
